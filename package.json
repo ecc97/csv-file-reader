@@ -1,0 +1,22 @@
+{
+  "name": "csv-file-reader",
+  "version": "1.0.0",
+  "description": "app for read data csv",
+  "main": "index.js",
+  "scripts": {
+    "test": "node dist/components/index.js",
+    "build": "node init && tsc --w"
+  },
+  "keywords": [
+    "file",
+    "csv",
+    "data-csv"
+  ],
+  "author": "ecc97",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
+    "typescript": "^5.5.4"
+  }
+}
